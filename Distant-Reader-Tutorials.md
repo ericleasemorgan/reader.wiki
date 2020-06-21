@@ -1,8 +1,10 @@
 Welcome to the Distant Reader Tutorial Page 
 
 Here are some tutorials:
-* [Tutorial 01 ](https://github.com/ericleasemorgan/reader/files/4630329/tutorial-01.txt) 
-* [How to create a study carrel: Tutorial # 2 (June 20, 2020)](#tut2)
+* [Tutorial 01 (May 13, 2020)](https://github.com/ericleasemorgan/reader/files/4630329/tutorial-01.txt) 
+* [Tutorial # 2: How to create a study carrel (June 20, 2020)](#tut2)
+* [Tutorial # 2: Add Context (June 20, 2020)](#tut2AddContext)
+* [Tutorial # 3: Update/Re-run a Carrel (June 20, 2020)](#tut3rerun)
 
 ***
 
@@ -101,7 +103,7 @@ where it will be 100% functional. As a bonus, you could save the carrel
 on a different Web server, and it will be 100% functional there as well.
 
 
-Adding context
+<a name="tut2AddContext">Adding context
 
 For extra credit (think, "icing on the cake"), one can add context (a
 title, a scope note, provenance, a date, and authorship) to a study
@@ -138,3 +140,25 @@ the context will seen at the top of the resulting page.
 --
 Eric Lease Morgan <emorgan@nd.edu>
 June 20, 2020 (First Day of Summer)
+
+***
+<a name="tut3rerun">The easiest and safest way to recreate/update a carrel:
+
+1. cd /export/reader/carrels/BCGVaccine
+2. sbatch make-carrel.slurm
+3. wait until the carrel is re-built
+4. re-run add-context.pl making sure to redirect the output to index.html
+
+**An advanced technique is to:**
+
+1. salloc
+2. wait for a node to warm up
+3. ssh compute-0 (or whatever the name of the node is)
+4. cd /export/reader/carrels/BCGVaccine
+5. /export/reader/bin/carrel2about.py > index.htm
+6. wait
+7. when you get your prompt back, exit
+8. re-run add-context.pl making sure to redirect the output to index.html
+The first technique is easy and straightforward. The second technique is faster but more techno-weenie.
+
+P.S. _If you get permission errors, then use sudo in conjunction with add-context.pl_
