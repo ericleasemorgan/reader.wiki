@@ -142,7 +142,7 @@ Eric Lease Morgan <emorgan@nd.edu>
 June 20, 2020 (First Day of Summer)
 
 ***
-<a name="tut3rerun">The easiest and safest way to recreate/update a carrel:
+<a name="tut3rerun">**The easiest and safest way to recreate/update a carrel**:
 
 1. cd /export/reader/carrels/BCGVaccine
 2. sbatch make-carrel.slurm
@@ -162,3 +162,6 @@ June 20, 2020 (First Day of Summer)
 The first technique is easy and straightforward. The second technique is faster but more techno-weenie.
 
 P.S. _If you get permission errors, then use sudo in conjunction with add-context.pl_
+
+Eric Lease Morgan <emorgan@nd.edu>
+June 20, 2020 (First Day of Summer)
