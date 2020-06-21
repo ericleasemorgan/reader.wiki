@@ -123,8 +123,7 @@ Here's how:
   4. Test your edits by first navigating to the cord directory (cd
      /export/cord/) and then running ./bin/add-context.pl <carrel> where
      <carrel> is the name of the study carrel. The result will be a stream of
-     HTML. Peruse the HTML. Is it what you desire? If not, then go to Step
-     # 3. If so, then continue.
+     HTML. Peruse the HTML. Is it what you desire? If not, then go back to previous step.  If so, then continue.
 
   5. Implement your edits by redirecting the resulting HTML to a file,
      like this: ./bin/add-context.pl <carrel> >
