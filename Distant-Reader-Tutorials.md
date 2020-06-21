@@ -103,7 +103,8 @@ where it will be 100% functional. As a bonus, you could save the carrel
 on a different Web server, and it will be 100% functional there as well.
 
 
-<a name="tut2AddContext">##Adding context
+<a name="tut2AddContext">Adding context
+-----------------------------------------------
 
 For extra credit (think, "icing on the cake"), one can add context (a
 title, a scope note, provenance, a date, and authorship) to a study
@@ -141,7 +142,8 @@ Eric Lease Morgan <emorgan@nd.edu>
 June 20, 2020 (First Day of Summer)
 
 ***
-<a name="tut3rerun">##The easiest and safest way to recreate/update a carrel
+<a name="tut3rerun">The easiest and safest way to recreate/update a carrel
+-----------------------------------------------
 
 1. cd /export/reader/carrels/BCGVaccine
 2. sbatch make-carrel.slurm
