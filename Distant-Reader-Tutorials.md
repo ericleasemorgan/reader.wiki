@@ -2,7 +2,7 @@ Welcome to the Distant Reader Tutorial Page
 
 Here are some tutorials:
 * [Tutorial 01 ](https://github.com/ericleasemorgan/reader/files/4630329/tutorial-01.txt) 
-* [How to create a study carrel: Tutorial # 2 (June 20, 2020)] (#tut2)
+* [How to create a study carrel: Tutorial # 2 (June 20, 2020](#tut2)
 
 ***
 
