@@ -1,6 +1,6 @@
-Welcome to the Distant Reader Tutorial Page 
+![DR Banner](https://distantreader.org/media/images/83551986-14ac9500-a4d7-11ea-95c4-cc1ae04cd939_F.original.jpg)
 
-Here are some tutorials:
+Here are some _Distant Reader Tutorials_:
 * [Tutorial 01 (May 13, 2020)](https://github.com/ericleasemorgan/reader/files/4630329/tutorial-01.txt) 
 * [Tutorial # 2: How to create a study carrel (June 20, 2020)](#tut2)
 * [Tutorial # 2: Add Context (June 20, 2020)](#tut2AddContext)
