@@ -2,9 +2,9 @@
 
 Here are some _Distant Reader Tutorials_:
 * [Tutorial 01 (May 13, 2020)](https://github.com/ericleasemorgan/reader/files/4630329/tutorial-01.txt) 
-* [Tutorial # 2: How to create a study carrel (June 20, 2020)](#tut2)
-* [Tutorial # 2: Add Context (June 20, 2020)](#tut2AddContext)
-* [Tutorial # 3: Update/Re-run a Carrel (June 20, 2020)](#tut3rerun)
+* [Tutorial 2: _How to create a study carrel_ (June 20, 2020)](#tut2)
+* [Tutorial 2: _Add Context_ (June 20, 2020)](#tut2AddContext)
+* [Tutorial 3: _Update/Re-run a Carrel_ (June 20, 2020)](#tut3rerun)
 
 ***
 
