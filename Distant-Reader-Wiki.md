@@ -1,7 +1,4 @@
-Welcome to the Distant Reader wiki!
-***
 ![Distant Reader](https://distantreader.org/media/images/83551986-14ac9500-a4d7-11ea-95c4-cc1ae04cd939_F.original.jpg)
-
 
 * [README](https://github.com/ericleasemorgan/reader/blob/master/README.md) is a great place to start 
 * [Want to Contribute? ](https://github.com/ericleasemorgan/reader/blob/master/CONTRIBUTING.md) 
