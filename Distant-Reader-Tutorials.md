@@ -128,11 +128,15 @@ Here's how:
 
   5. Implement your edits by redirecting the resulting HTML to a file,
      like this:` ./bin/add-context.pl <carrel> >`
-     `/export/reader/carrels/<carrel>/index.html` where `<carrel>` is the name of
+     `/export/reader/carrels/<carrel>/home.html` where `<carrel>` is the name of
      the study carrel.
 
 By this point one ought to be able to open up the study carrel's URL, and
 the context will seen at the top of the resulting page.
+
+  6. If you like the new carrel page context section and want to use it to replace your carrel's default *.htm then go to `/export/reader/carrels/<carrel>/home.html` where `<carrel>` is the name of the study carrel and cp your home.html over your index.htm file.
+
+
 
 "Fun with distant reading!"
 …
