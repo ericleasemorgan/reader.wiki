@@ -121,8 +121,8 @@ Here's how:
      VERY simple, and make sure each name-value pair is delimited by a tab
      character.
 
-  4. Test your edits by first navigating to the cord directory (cd
-     /export/cord/) and then running `./bin/add-context.pl <carrel> `where
+  4. Test your edits by first navigating to the cord directory (`cd`
+     `/export/cord/`) and then running `./bin/add-context.pl <carrel> `where
     ` <carrel> `is the name of the study carrel. The result will be a stream of
      HTML. Peruse the HTML. Is it what you desire? If not, then go back to previous step.  If so, then continue.
 
@@ -145,24 +145,24 @@ June 20, 2020 (First Day of Summer)
 <a name="tut3rerun">The easiest and safest way to recreate/update a carrel
 -----------------------------------------------
 
-1. cd /export/reader/carrels/BCGVaccine
-2. sbatch make-carrel.slurm
+1. `cd /export/reader/carrels/<Your Carrel Name>`
+2. `sbatch make-carrel.slurm`
 3. wait until the carrel is re-built
-4. re-run add-context.pl making sure to redirect the output to index.html
+4. re-run `add-context.pl` making sure to redirect the output to index.html
 
 **An advanced technique is to:**
 
-1. salloc
+1. `salloc`
 2. wait for a node to warm up
-3. ssh compute-0 (or whatever the name of the node is)
-4. cd /export/reader/carrels/BCGVaccine
-5. /export/reader/bin/carrel2about.py > index.htm
+3. `ssh compute-0` (or whatever the name of the node is)
+4. `cd /export/reader/carrels/<Your Carrel Name>`
+5. `/export/reader/bin/carrel2about.py > index.htm`
 6. wait
-7. when you get your prompt back, exit
-8. re-run add-context.pl making sure to redirect the output to index.html
-The first technique is easy and straightforward. The second technique is faster but more techno-weenie.
+7. when you get your prompt back, `exit`
+8. re-run `add-context.pl` making sure to redirect the output to index.html
+The first technique is easy and straightforward. The second technique is faster but more finnicky.
 
-P.S. _If you get permission errors, then use sudo in conjunction with add-context.pl_
+P.S. _If you get permission errors, then use sudo in conjunction with add-context.pl if you have that right or reach out on Slack or via email_
 
 Eric Lease Morgan <emorgan@nd.edu>
 June 20, 2020 (First Day of Summer)
