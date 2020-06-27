@@ -113,7 +113,7 @@ Here's how:
 
   1. Ssh to 149.165.170.150.
 
-  2. Duplicate any of the files in /export/cord/etc/contexts making sure
+  2. Duplicate any of the files in `/export/cord/etc/contexts` making sure
      the duplicate file has the same name as the study carrel in question.
 
   3. Edit the duplicated file and give values to each of the named fields
@@ -122,13 +122,13 @@ Here's how:
      character.
 
   4. Test your edits by first navigating to the cord directory (cd
-     /export/cord/) and then running ./bin/add-context.pl <carrel> where
-     <carrel> is the name of the study carrel. The result will be a stream of
+     /export/cord/) and then running `./bin/add-context.pl <carrel> `where
+    ` <carrel> `is the name of the study carrel. The result will be a stream of
      HTML. Peruse the HTML. Is it what you desire? If not, then go back to previous step.  If so, then continue.
 
   5. Implement your edits by redirecting the resulting HTML to a file,
-     like this: ./bin/add-context.pl <carrel> >
-     /export/reader/carrels/<carrel>/index.html where <carrel> is the name of
+     like this:` ./bin/add-context.pl <carrel> >`
+     `/export/reader/carrels/<carrel>/index.html` where `<carrel>` is the name of
      the study carrel.
 
 By this point one ought to be able to open up the study carrel's URL, and
