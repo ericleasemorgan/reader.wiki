@@ -46,3 +46,4 @@ The random model is time consuming to compute, so the authors do provide an appr
 1. Compute `n(w,d)` over all documents `d`.
 1. Calculate `n(w)` and `H(w | C)` for all words `w` appearing in the corpus.
 1. Compute `I(w | C)` for all words `w` appearing in the corpus.
+1. Pick a threshold `L > 0`. For all words, add a word `w` to the stop word list if `I(w | C)` is less than `L`.
