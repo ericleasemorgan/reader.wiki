@@ -25,7 +25,8 @@ The classical way of measuring information content is with entropy, defined as
 
     H(w | C) = - sum { p(d | w) log p(d | w) : for all d in C }
 
-Entropy is a real number between 0 and 1.
+Entropy is a non-negative real number.
+(In this situation the maximum entropy is `log(D)`, where `D` is the number of documents in the corpus.)
 The problem with just using entropy is that a word that appears randomly across the whole corpus would have a high entropy.
 On the other hand a word appearing in exactly one document would have an entropy of 0.
 The authors address this by asking what the entropy of a word would be if all the words are shuffled randomly between documents.
